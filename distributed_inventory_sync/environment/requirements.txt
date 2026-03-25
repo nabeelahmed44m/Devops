@@ -1,0 +1,6 @@
+fastapi==0.109.0
+uvicorn==0.27.0
+# Failure: Pydantic v2 has BaseSettings in the separate package `pydantic-settings`
+# which is missing from this list.
+pydantic==2.5.3
+# MISSING: pydantic-settings==2.1.0 

@@ -1,0 +1,10 @@
+# task.toml
+name = "distributed_inventory_sync"
+difficulty = "hard"
+category = "devops"
+tags = ["docker", "fastapi", "dependencies", "networking", "python"]
+health_check_url = "http://localhost:8080/health"
+timeout = 600
+
+[environment.runtime]
+python = "3.12"
